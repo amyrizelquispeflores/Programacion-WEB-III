@@ -1,0 +1,10 @@
+// 2. Función que invierte una cadena
+function miFuncion(texto) {
+    let resultado = '';
+    for (let i = texto.length - 1; i >= 0; i--) {
+        resultado += texto[i];
+    }
+    return resultado;
+}
+let cad = miFuncion("abcd");
+console.log(cad);
